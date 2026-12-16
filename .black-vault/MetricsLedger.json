@@ -1198,6 +1198,12 @@
       "commit": "d1f3ac9",
       "version": "nightly",
       "notes": "Automated nightly gate run"
+    },
+    {
+      "date": "2026-12-16T13:10:36Z",
+      "commit": "24ee84c",
+      "version": "nightly",
+      "notes": "Automated nightly gate run"
     }
   ]
 }
