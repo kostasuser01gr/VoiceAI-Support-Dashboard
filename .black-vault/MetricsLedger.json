@@ -1252,6 +1252,12 @@
       "commit": "7ee5ca4",
       "version": "nightly",
       "notes": "Automated nightly gate run"
+    },
+    {
+      "date": "2026-12-25T08:33:25Z",
+      "commit": "e0dd335",
+      "version": "nightly",
+      "notes": "Automated nightly gate run"
     }
   ]
 }
